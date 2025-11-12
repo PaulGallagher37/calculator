@@ -27,7 +27,7 @@ body {
     border: solid rgb(190, 190, 190) 2px;
     border-radius: 0.5rem;
     width: 30%;
-    height: 80%;
+    height: 90%;
     margin-top: 1.5rem;
     margin-bottom: 2rem;
     background-color: black;
@@ -49,14 +49,15 @@ body {
     border-radius: 0.25rem;
     font-size: 4rem;
     padding: 0.5rem;
+    text-align: right;
 }
 
 .button-layout {
     background-color: rgb(61, 61, 61);
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(4, 1fr);
-    height: 70%;
+    grid-template-rows: repeat(5, 1fr);
+    height: 80%;
     width: 80%;
     margin-top: 2rem;
     margin-bottom: 2rem;
@@ -69,4 +70,8 @@ body {
     margin: 0.4rem;
     background-color: #b4b3b3;
     font-size: 2rem;
+}
+
+.operator-button {
+    background-color: rgb(211, 146, 25);
 }
